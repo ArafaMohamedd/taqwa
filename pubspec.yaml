@@ -1,0 +1,42 @@
+name: taqwa_flutter
+description: تطبيق تقوى للقرآن والأحاديث ومواقيت الصلاة.
+publish_to: none
+version: 1.1.40+25
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  adhan: ^2.0.0
+  audioplayers: ^5.2.1
+  flutter_compass: ^0.8.1
+  flutter_local_notifications: ^18.0.1
+  geolocator: ^13.0.2
+  intl: ^0.20.2
+  screen_brightness: ^2.1.6
+  shared_preferences: ^2.5.3
+  timezone: ^0.10.0
+  url_launcher: ^6.2.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/
+    - assets/licenses/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: Mushaf
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
