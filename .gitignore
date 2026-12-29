@@ -59,3 +59,9 @@ app.*.map.json
 # Built release artifacts stay on this machine, not in the source backup
 /*.apk
 /*.aab
+.irsim/
+
+# Local tooling state and full screenshot capture sets stay on this machine
+.agents/
+.irsim.json
+/store/screenshots/all/
