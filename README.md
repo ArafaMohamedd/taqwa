@@ -25,4 +25,15 @@ flutter build apk --debug
 - `lib/daily_model.dart` الحساب حسب المنطقة الزمنية والتقويم والقبلة.
 - `lib/daily_screens.dart` شاشة الصلاة والتنبيهات والتقويم والصيام والإعدادات.
 
-تستخدم هذه النسخة معرّف التطبيق `org.taqwa.app` وتحتفظ بإعداداتها وموضع القراءة والعدادات محليًا. تُجدَّد التنبيهات عند فتح التطبيق. تحمل ملفات البيانات تفاصيل مصادرها، وتوجد تراخيص الخطوط والبيانات في `assets/licenses`.
+تستخدم هذه النسخة معرّف التطبيق `org.taqwa.app` وتحتفظ بإعداداتها وموضع القراءة والعدادات محليًا. تُجدَّد التنبيهات عند فتح التطبيق. تحمل ملفات البيانات تفاصيل مصادرها، وتوجد تراخيص الخطوط والبيانات في `assets/licenses`.
+
+## لقطات الشاشة
+
+<p>
+  <img src="screenshots/taqwa-prayer.jpg" width="200" alt="مواقيت الصلاة">
+  <img src="screenshots/taqwa-adhkar.jpg" width="200" alt="الأذكار والسبحة">
+  <img src="screenshots/taqwa-hadith.jpg" width="200" alt="مكتبة الأحاديث">
+  <img src="screenshots/taqwa-mushaf_search.jpg" width="200" alt="المصحف والبحث في الآيات">
+  <img src="screenshots/taqwa-fatiha.jpg" width="200" alt="صفحة المصحف، الفاتحة">
+  <img src="screenshots/taqwa-baqara.jpg" width="200" alt="صفحة المصحف، البقرة">
+</p>
